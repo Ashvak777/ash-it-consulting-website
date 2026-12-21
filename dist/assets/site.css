@@ -152,14 +152,14 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .feat div:hover{border-color:#9dbbe0;transform:translateY(-3px)}
 .feat h3{font-size:15px;letter-spacing:-.02em;margin:0 0 6px}
 .feat p{margin:0;font-size:13px;color:#607286;line-height:1.65}
-.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(40px,6vw,70px)}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:clamp(40px,6vw,70px)}
 .roles div{background:#fff;border:1px solid #d8e2ed;border-radius:14px;padding:22px}
 .roles small{font:500 10px 'DM Mono',monospace;letter-spacing:.12em;color:#3478dd}
 .roles h3{font-size:16px;letter-spacing:-.03em;margin:8px 0 6px}
 .roles p{margin:0;font-size:12.5px;color:#607286;line-height:1.6}
 .footer .ms-note{grid-column:1/-1;margin:28px 0 0;font-size:11px;line-height:1.7;color:#5f7187;max-width:900px}
 .final-cta h2 em{font-family:'Playfair Display',serif;font-weight:600;color:#9ad0ff}
-@media(max-width:1000px){.pillars,.split2,.solution{grid-template-columns:1fr}.sov-grid,.region{grid-template-columns:1fr 1fr}.metrics,.roles{grid-template-columns:1fr 1fr}.metrics div:nth-child(2){border-right:0}.metrics div:nth-child(-n+2){border-bottom:1px solid #d8e2ed}}
+@media(max-width:1000px){.pillars,.split2,.solution{grid-template-columns:1fr}.sov-grid,.region{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:1fr 1fr}.roles{grid-template-columns:1fr}.metrics div:nth-child(2){border-right:0}.metrics div:nth-child(-n+2){border-bottom:1px solid #d8e2ed}}
 @media(max-width:620px){.sov-grid,.region,.feat,.metrics,.roles{grid-template-columns:1fr}.metrics div{border-right:0;border-bottom:1px solid #d8e2ed}.metrics div:last-child{border-bottom:0}.pillar{padding:24px}.seq .badges{margin-top:22px}}
 .footer{gap:0 10vw}.footer-links{margin-bottom:8px}
 /* hero: reference architecture panel (desktop), dissolves into the scroll sequence */
